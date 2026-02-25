@@ -1,0 +1,99 @@
+﻿@using Microsoft.AspNetCore.Identity
+@using DomesticHelperSkillsFinder.Models
+@inject SignInManager<ApplicationUser> SignInManager
+@inject UserManager<ApplicationUser> UserManager
+
+@{
+    ViewData["Title"] = "Register";
+}
+
+<div class="login-page-container d-flex align-items-center justify-content-center">
+    <div class="main-glass-box d-flex flex-column flex-md-row overflow-hidden shadow-lg animate-fade-in">
+
+        <div class="welcome-section d-flex align-items-center justify-content-center p-4 p-md-5 text-center text-white">
+            <div class="welcome-content z-index-1">
+                <div class="icon-circle mb-4">
+                    <i class="bi bi-person-plus display-4"></i>
+                </div>
+                <h2 class="fw-bold mb-3">Join Us!</h2>
+                <p class="mb-4 opacity-75">
+                    Create an account to start finding the best domestic helpers or to share your skills with employers.
+                </p>
+                <h6 class="mb-3 small text-uppercase fw-bold opacity-50">Already have an account?</h6>
+                <a asp-action="Login" class="btn btn-outline-light rounded-pill px-4 py-2 hover-scale small">Sign In</a>
+            </div>
+            <div class="inner-circle"></div>
+        </div>
+
+        <div class="form-section p-4 p-md-5 d-flex flex-column justify-content-center">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold text-black mb-1">Create Account</h2>
+                <div class="accent-line mx-auto"></div>
+            </div>
+
+            <form asp-controller="Account" asp-action="Register" method="post" class="login-form">
+
+                <div class="input-group-custom mb-2">
+                    <span class="input-icon"><i class="bi bi-person"></i></span>
+                    <input type="text" name="FirstName" placeholder="First Name" required class="glass-input" />
+                </div>
+
+                <div class="input-group-custom mb-2">
+                    <span class="input-icon"><i class="bi bi-person"></i></span>
+                    <input type="text" name="LastName" placeholder="Last Name" required class="glass-input" />
+                </div>
+
+                <div class="input-group-custom mb-2">
+                    <span class="input-icon"><i class="bi bi-envelope-at"></i></span>
+                    <input type="email" name="Email" placeholder="Email Address" required class="glass-input" />
+                </div>
+
+                <div class="input-group-custom mb-2">
+                    <span class="input-icon"><i class="bi bi-shield-lock"></i></span>
+                    <input type="password" name="Password" placeholder="Password" required class="glass-input" />
+                </div>
+
+                <div class="input-group-custom mb-2">
+                    <span class="input-icon"><i class="bi bi-shield-check"></i></span>
+                    <input type="password" name="ConfirmPassword" placeholder="Confirm Password" required class="glass-input" />
+                </div>
+
+                <p class="mb-2 small fw-bold text-muted">Register as...</p>
+
+                <div class="row g-2 mb-2 text-center mx-auto" style="max-width: 350px;">
+                    <div class="col-6">
+                        <input type="radio" name="UserRole" id="roleEmployer" value="Employer" class="btn-check" required>
+                        <label class="role-box w-100 p-2 shadow-sm" for="roleEmployer">
+                            <i class="bi bi-briefcase mb-1 d-block"></i>
+                            <div class="fw-bold" style="font-size: 0.8rem;">Employer</div>
+                            <div class="text-muted" style="font-size: 0.55rem;">Looking for help</div>
+                        </label>
+                    </div> 
+
+                    <div class="col-6">
+                        <input type="radio" name="UserRole" id="roleHelper" value="Helper" class="btn-check">
+                        <label class="role-box w-100 p-2 shadow-sm" for="roleHelper">
+                            <i class="bi bi-person-badge mb-1 d-block"></i>
+                            <div class="fw-bold" style="font-size: 0.8rem;">Helper</div>
+                            <div class="text-muted" style="font-size: 0.55rem;">Looking for work</div>
+                        </label>
+                    </div>
+
+
+                </div>
+
+                @if (ViewBag.Error != null)
+                {
+                    <div class="alert alert-danger-glass p-2 small mb-3 text-center">
+                        <i class="bi bi-x-circle me-2"></i> @ViewBag.Error
+                    </div>
+                }
+
+                <button type="submit" class="btn btn-register-gradient w-100 rounded-pill py-2 fw-bold mt-3">
+                    Register Now
+                </button>
+            </form>
+        </div>
+
+    </div>
+</div>

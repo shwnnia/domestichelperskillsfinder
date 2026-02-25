@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\DomesticHelperSkillsFinder\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8C064E-4BA8-400C-6564-D21CFCF80E52}|DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder.csproj|c:\\domestichelperskillsfinder\\domestichelperskillsfinder\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA8C064E-4BA8-400C-6564-D21CFCF80E52}|DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder.csproj|solutionrelative:domestichelperskillsfinder\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8C064E-4BA8-400C-6564-D21CFCF80E52}|DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder.csproj|c:\\domestichelperskillsfinder\\domestichelperskillsfinder\\views\\admin\\managehelpers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA8C064E-4BA8-400C-6564-D21CFCF80E52}|DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder.csproj|solutionrelative:domestichelperskillsfinder\\views\\admin\\managehelpers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8C064E-4BA8-400C-6564-D21CFCF80E52}|DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder.csproj|c:\\domestichelperskillsfinder\\domestichelperskillsfinder\\models\\viewmodels\\admindashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA8C064E-4BA8-400C-6564-D21CFCF80E52}|DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder.csproj|solutionrelative:domestichelperskillsfinder\\models\\viewmodels\\admindashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8C064E-4BA8-400C-6564-D21CFCF80E52}|DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder.csproj|c:\\domestichelperskillsfinder\\domestichelperskillsfinder\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA8C064E-4BA8-400C-6564-D21CFCF80E52}|DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder.csproj|solutionrelative:domestichelperskillsfinder\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8C064E-4BA8-400C-6564-D21CFCF80E52}|DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder.csproj|c:\\domestichelperskillsfinder\\domestichelperskillsfinder\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA8C064E-4BA8-400C-6564-D21CFCF80E52}|DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder.csproj|solutionrelative:domestichelperskillsfinder\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8C064E-4BA8-400C-6564-D21CFCF80E52}|DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder.csproj|c:\\domestichelperskillsfinder\\domestichelperskillsfinder\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{EA8C064E-4BA8-400C-6564-D21CFCF80E52}|DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder.csproj|solutionrelative:domestichelperskillsfinder\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8C064E-4BA8-400C-6564-D21CFCF80E52}|DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder.csproj|c:\\domestichelperskillsfinder\\domestichelperskillsfinder\\views\\admin\\manageemployers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA8C064E-4BA8-400C-6564-D21CFCF80E52}|DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder.csproj|solutionrelative:domestichelperskillsfinder\\views\\admin\\manageemployers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8C064E-4BA8-400C-6564-D21CFCF80E52}|DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder.csproj|c:\\domestichelperskillsfinder\\domestichelperskillsfinder\\views\\helper\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA8C064E-4BA8-400C-6564-D21CFCF80E52}|DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder.csproj|solutionrelative:domestichelperskillsfinder\\views\\helper\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8C064E-4BA8-400C-6564-D21CFCF80E52}|DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder.csproj|c:\\domestichelperskillsfinder\\domestichelperskillsfinder\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA8C064E-4BA8-400C-6564-D21CFCF80E52}|DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder.csproj|solutionrelative:domestichelperskillsfinder\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8C064E-4BA8-400C-6564-D21CFCF80E52}|DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder.csproj|c:\\domestichelperskillsfinder\\domestichelperskillsfinder\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA8C064E-4BA8-400C-6564-D21CFCF80E52}|DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder.csproj|solutionrelative:domestichelperskillsfinder\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ManageHelpers.cshtml",
+              "DocumentMoniker": "C:\\DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder\\Views\\Admin\\ManageHelpers.cshtml",
+              "RelativeDocumentMoniker": "DomesticHelperSkillsFinder\\Views\\Admin\\ManageHelpers.cshtml",
+              "ToolTip": "C:\\DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder\\Views\\Admin\\ManageHelpers.cshtml",
+              "RelativeToolTip": "DomesticHelperSkillsFinder\\Views\\Admin\\ManageHelpers.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T05:39:20.462Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "DomesticHelperSkillsFinder\\Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "C:\\DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "DomesticHelperSkillsFinder\\Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T12:30:36.483Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminDashboardViewModel.cs",
+              "DocumentMoniker": "C:\\DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder\\Models\\ViewModels\\AdminDashboardViewModel.cs",
+              "RelativeDocumentMoniker": "DomesticHelperSkillsFinder\\Models\\ViewModels\\AdminDashboardViewModel.cs",
+              "ToolTip": "C:\\DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder\\Models\\ViewModels\\AdminDashboardViewModel.cs",
+              "RelativeToolTip": "DomesticHelperSkillsFinder\\Models\\ViewModels\\AdminDashboardViewModel.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCEAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T12:03:46.518Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "DomesticHelperSkillsFinder\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "DomesticHelperSkillsFinder\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAwwHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T22:45:06.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "DomesticHelperSkillsFinder\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "DomesticHelperSkillsFinder\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAiwLUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T12:39:40.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "DomesticHelperSkillsFinder\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "DomesticHelperSkillsFinder\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-02-24T12:43:12.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ManageEmployers.cshtml",
+              "DocumentMoniker": "C:\\DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder\\Views\\Admin\\ManageEmployers.cshtml",
+              "RelativeDocumentMoniker": "DomesticHelperSkillsFinder\\Views\\Admin\\ManageEmployers.cshtml",
+              "ToolTip": "C:\\DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder\\Views\\Admin\\ManageEmployers.cshtml",
+              "RelativeToolTip": "DomesticHelperSkillsFinder\\Views\\Admin\\ManageEmployers.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T05:39:46.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "DomesticHelperSkillsFinder\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "DomesticHelperSkillsFinder\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA3wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T12:28:46.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder\\Views\\Helper\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "DomesticHelperSkillsFinder\\Views\\Helper\\Dashboard.cshtml",
+              "ToolTip": "C:\\DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder\\Views\\Helper\\Dashboard.cshtml",
+              "RelativeToolTip": "DomesticHelperSkillsFinder\\Views\\Helper\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T12:40:48.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "DomesticHelperSkillsFinder\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\DomesticHelperSkillsFinder\\DomesticHelperSkillsFinder\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "DomesticHelperSkillsFinder\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAMBAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T12:24:19.143Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

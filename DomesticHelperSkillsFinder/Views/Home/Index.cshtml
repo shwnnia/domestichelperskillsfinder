@@ -1,0 +1,31 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="container-fluid mt-lg-5 mt-3">
+    <div class="row align-items-center">
+
+        <div class="col-md-6 col-12 px-4 px-md-5 text-center text-md-start mb-5 mb-md-0">
+            <h1 class="display-5 display-md-4 fw-bold mb-4 hero-title">
+                Welcome to Domestic Helper Skills Finder!
+            </h1>
+
+            <p class="lead mb-5 text-secondary hero-text mobile-bg-watermark mx-auto mx-md-0" style="max-width: 500px;">
+                We’re here to make connecting employers and domestic helpers simple, safe, and
+                stress-free. Employers can quickly find helpers with the right skills for their
+                household needs, while helpers get a space to share their experience, skills, and
+                availability.
+            </p>
+
+            <a asp-controller="Account" asp-action="Login"
+               class="btn btn-outline-dark fw-bold rounded-pill px-5 py-2 btn-hover">
+                Get Started →
+            </a>
+        </div>
+
+        <div class="col-md-6 d-none d-md-block text-center">
+            <img src="~/logo.png" alt="Logo" class="img-fluid hero-img" style="max-height: 600px; width: auto;" />
+        </div>
+
+    </div>
+</div>

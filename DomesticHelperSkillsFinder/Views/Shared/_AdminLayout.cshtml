@@ -1,0 +1,185 @@
+﻿@using System.Security.Claims
+@model DomesticHelperSkillsFinder.Models.ViewModels.AdminDashboardViewModel
+
+@{
+    var fullName = User.FindFirst("FullName")?.Value
+                   ?? User.Identity?.Name
+                   ?? "Admin";
+
+    var initials = "";
+    if (!string.IsNullOrEmpty(fullName))
+    {
+        var parts = fullName.Split(' ', StringSplitOptions.RemoveEmptyEntries);
+        if (parts.Length >= 2)
+        {
+            initials = parts[0][0].ToString() + parts[1][0].ToString();
+        }
+        else
+        {
+            initials = parts[0][0].ToString();
+        }
+    }
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>@ViewData["Title"] - DomesticHelperSkillsFinder</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+
+    <div class="admin-container">
+        <aside class="admin-sidebar shadow-sm">
+            <div class="sidebar-brand px-4 py-4">
+                <h4 class="fw-bold text-primary mb-0"> DHSKILLS <span class="text-orange small">FINDER</span></h4>
+            </div>
+
+            <nav class="list-group list-group-flush px-3">
+                <a asp-controller="Admin" asp-action="Dashboard"
+                   class="nav-item @(ViewContext.RouteData.Values["action"]?.ToString() == "Dashboard" ? "active" : "")">
+                    <i class="bi bi-grid-fill me-2"></i> Overview
+                </a>
+
+                <a asp-controller="Admin" asp-action="ManageHelpers"
+                   class="nav-item @(ViewContext.RouteData.Values["action"]?.ToString() == "ManageHelpers" ? "active" : "")">
+                    <i class="bi bi-people-fill me-2"></i> Manage Helpers
+                </a>
+
+                <a asp-controller="Admin" asp-action="ManageEmployers"
+                   class="nav-item @(ViewContext.RouteData.Values["action"]?.ToString() == "ManageEmployers" ? "active" : "")">
+                    <i class="bi bi-building-fill me-2"></i> Manage Employers
+                </a>
+
+                <a asp-controller="Admin" asp-action="SkillMonitoring"
+                   class="nav-item @(ViewContext.RouteData.Values["action"]?.ToString() == "SkillMonitoring" ? "active" : "")">
+                    <i class="bi bi-clipboard-check-fill me-2"></i> Skills Monitoring
+                </a>
+
+                <a asp-controller="Admin" asp-action="UserReports"
+                   class="nav-item @(ViewContext.RouteData.Values["action"]?.ToString() == "UserReports" ? "active" : "")">
+                    <i class="bi bi-chat-left-dots-fill me-2"></i> User Reports
+                </a>
+
+                <hr class="my-2 text-muted">
+
+                <a asp-controller="Admin" asp-action="Settings"
+                   class="nav-item @(ViewContext.RouteData.Values["action"]?.ToString() == "Settings" ? "active" : "")">
+                    <i class="bi bi-gear-fill me-2"></i> Settings
+                </a>
+
+                <form asp-controller="Account" asp-action="Logout" method="post" class="mt-2">
+                    <button type="submit" class="nav-item text-danger border-0 bg-transparent w-100 text-start">
+                        <i class="bi bi-box-arrow-left me-2"></i> Logout
+                    </button>
+                </form>
+            </nav>
+        </aside>
+
+
+            <!-- ✅ THIS WAS MISSING -->
+            @RenderBody()
+
+    </div>
+
+    <script>
+        const searchInput = document.getElementById("userSearch");
+        const suggestionsBox = document.getElementById("searchSuggestions");
+
+        searchInput.addEventListener("keyup", async function () {
+            const term = this.value.trim();
+
+            if (term.length < 2) {
+                suggestionsBox.style.display = "none";
+                suggestionsBox.innerHTML = "";
+                return;
+            }
+
+            const response = await fetch(`/Admin/SearchUsers?term=${term}`);
+            const users = await response.json();
+
+            suggestionsBox.innerHTML = "";
+
+            if (users.length === 0) {
+                suggestionsBox.innerHTML = `<div class="dropdown-item text-muted">No users found</div>`;
+            } else {
+                users.forEach(u => {
+                    suggestionsBox.innerHTML += `
+                        <a href="/Admin/UserDetails/${u.id}" class="dropdown-item">
+                            <strong>${u.name}</strong><br/>
+                        </a>
+                    `;
+                });
+            }
+
+            suggestionsBox.style.display = "block";
+        });
+
+        document.addEventListener("click", function (e) {
+            if (!searchInput.contains(e.target)) {
+                suggestionsBox.style.display = "none";
+            }
+        });
+    </script>
+
+</body>
+</html>
+
+<style>
+    .admin-container {
+        display: flex;
+        min-height: 100vh;
+        width: 100%;
+        background-color: #f5faf4;
+    }
+
+    .admin-sidebar {
+        width: 280px;
+        background: white;
+        border-right: 1px solid #dee2e6;
+        height: 100vh;
+        position: fixed;
+        left: 0;
+        top: 0;
+        z-index: 1000;
+    }
+
+    .nav-item {
+        display: block;
+        padding: 12px 20px;
+        color: #6c757d;
+        text-decoration: none;
+        border-radius: 8px;
+        transition: 0.3s;
+        font-weight: 500;
+        margin-bottom: 5px;
+    }
+
+        .nav-item:hover {
+            background-color: #f8f9fa;
+            color: #0d6efd;
+        }
+
+        .nav-item.active {
+            background-color: #0d6efd;
+            color: white !important;
+            box-shadow: 0 4px 10px rgba(13,110,253,.2);
+        }
+
+    .text-orange {
+        color: #fd7e14;
+    }
+
+    /* Top Bar & Profile Styles */
+    .bg-orange {
+        background-color: #fd7e14;
+    }
+
+    .cursor-pointer {
+        cursor: pointer;
+    }
+
+
+  
+</style>

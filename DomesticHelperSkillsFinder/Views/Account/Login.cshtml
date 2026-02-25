@@ -1,0 +1,69 @@
+﻿@using Microsoft.AspNetCore.Identity
+@using DomesticHelperSkillsFinder.Models
+@inject SignInManager<ApplicationUser> SignInManager
+@inject UserManager<ApplicationUser> UserManager
+
+@{
+    ViewData["Title"] = "Login";
+}
+
+<div class="login-page-container d-flex align-items-center justify-content-center">
+    <div class="main-glass-box d-flex flex-column flex-md-row overflow-hidden shadow-lg animate-fade-in">
+
+        <div class="welcome-section d-flex align-items-center justify-content-center p-4 p-md-5 text-center text-white">
+            <div class="welcome-content z-index-1">
+                <div class="icon-circle mb-4">
+                    <i class="bi bi-person-circle display-1 mb-4 opacity-75"></i>
+                </div>
+
+                <h2 class="fw-bold mb-3">Hello, Welcome!</h2>
+                <p class="mb-4 opacity-75">
+                    Use your email and password to log in. Remember your login info to access your account easily.
+                </p>
+                <h6 class="mb-3 small text-uppercase fw-bold opacity-50">Don't have an account yet?</h6>
+                <a asp-action="Register" class="btn btn-outline-light rounded-pill px-4 py-2 hover-scale small">Create Account</a>
+            </div>
+            <div class="inner-circle"></div>
+        </div>
+
+        <div class="form-section p-4 p-md-5 d-flex flex-column justify-content-center">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold text-black mb-1">Sign In</h2>
+                <div class="accent-line mx-auto"></div>
+            </div>
+
+            <form asp-controller="Account" asp-action="Login" method="post" class="login-form">
+                <div class="input-group-custom mb-3">
+                    <span class="input-icon"><i class="bi bi-envelope-at"></i></span>
+                    <input type="email" name="Email" placeholder="Email Address" required class="glass-input" />
+                </div>
+
+                <div class="input-group-custom mb-2">
+                    <span class="input-icon"><i class="bi bi-shield-lock"></i></span>
+                    <input type="password" name="Password" placeholder="Password" required class="glass-input" />
+                </div>
+
+                <div class="d-flex justify-content-between align-items-center mb-4 px-2">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="rememberMe">
+                        <label class="form-check-label text-black small" for="rememberMe">Remember</label>
+                    </div>
+                    <a asp-controller="Account" asp-action="ForgotPassword" class="forgot-password-link">Forgot?</a>
+                </div>
+
+                @if (ViewBag.Error != null)
+                {
+                    <div class="alert alert-danger-glass p-2 small mb-3 text-center">
+                        <i class="bi bi-x-circle me-2"></i> @ViewBag.Error
+                    </div>
+                }
+
+                <button type="submit" class="btn btn-login-gradient w-100 rounded-pill py-2 fw-bold">
+                    Login Now
+                </button>
+            </form>
+        </div>
+
+    </div>
+</div>
+
